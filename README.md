@@ -1,9 +1,14 @@
 # Kidney CT Classifier: ResNet50 (Proposed) + Grad-CAM
 
+[![Live Demo on Hugging Face](https://img.shields.io/badge/🤗%20Live%20Demo-Hugging%20Face%20Spaces-blue?style=for-the-badge)](https://huggingface.co/spaces/dddddddddddkhbvhb/kidney-ct-classifier)
+
 A web app that classifies kidney CT images into four classes (**Normal, Cyst, Tumor, Stone**) using the
 proposed **ResNet50** model, and shows a **Grad-CAM** heatmap for each prediction.
 
-**Live demo:** https://huggingface.co/spaces/dddddddddddkhbvhb/kidney-ct-classifier
+## 🔗 Live Demo
+**Try it here:** https://huggingface.co/spaces/dddddddddddkhbvhb/kidney-ct-classifier
+
+Direct app link (full screen): https://dddddddddddkhbvhb-kidney-ct-classifier.static.hf.space
 
 ## Features
 - Upload a CT image by drag and drop or the file picker
